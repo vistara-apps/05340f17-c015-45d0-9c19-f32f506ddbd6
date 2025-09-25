@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "CryptoSignal Bot",
+    "subtitle": "Built with Zara",
+    "description": "CryptoSignal Bot is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://05340f17c01545d09c19f32f506ddbd6-4rn2.vercel.app",
+    "splashImageUrl": "https://05340f17c01545d09c19f32f506ddbd6-4rn2.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://05340f17c01545d09c19f32f506ddbd6-4rn2.vercel.app/image.png",
+    "tagline": "CryptoSignal Bot",
+    "screenshotUrls": [
+      "https://05340f17c01545d09c19f32f506ddbd6-4rn2.vercel.app/screenshot.png",
+      "https://05340f17c01545d09c19f32f506ddbd6-4rn2.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://05340f17c01545d09c19f32f506ddbd6-4rn2.vercel.app/api/webhook"
+  }
+}
